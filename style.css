@@ -1,0 +1,20 @@
+.header{
+background-color: bisque;
+color: black;
+text-align: center;
+font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.navbar{
+    background-color:cornflowerblue;
+    display: flex;
+    position: relative;
+    justify-content: center;
+    align-items: center;
+    padding: 10px 20px;
+
+    color: black;
+    font-size: 25;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+

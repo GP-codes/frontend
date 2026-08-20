@@ -92,3 +92,119 @@ font-family: Verdana, Geneva, Tahoma, sans-serif;
     font-family: Verdana, Geneva, Tahoma, sans-serif;
 }
 
+.feed-container{
+  width: 100%;
+  max-width: 500px;
+  margin: 30px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.card{
+  background-color: white;
+  border: 1px solid lightgray;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  padding: 16px 20px;
+  box-sizing: border-box;
+}
+
+.create-post-card h3{
+  margin: 0 0 10px 0;
+  font-size: 1.1rem;
+  color: dimgray;
+}
+
+.create-post-card textarea{
+  width: 100%;
+  box-sizing: border-box;
+  resize: vertical;
+  border: 1px solid darkgray;
+  border-radius: 6px;
+  padding: 10px;
+  font-family: inherit;
+  font-size: 0.95rem;
+}
+
+.create-post-card textarea:focus{
+  border-color: cornflowerblue;
+  outline: none;
+}
+
+.btn-post{
+  margin-top: 10px;
+  background-color: cornflowerblue;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 16px;
+  font-weight: bold;
+  cursor: pointer;
+  float: right;
+}
+
+.btn-post:hover{
+  background-color: royalblue;
+}
+
+.post-header{
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.post-author{
+  margin: 0;
+  font-size: 1rem;
+  color: black;
+}
+
+.post-time{
+  font-size: 0.75rem;
+  color: gray;
+}
+
+.btn-delete{
+  background: none;
+  border: none;
+  font-size: 1.3rem;
+  color: gray;
+  cursor: pointer;
+  padding: 0 4px;
+}
+
+.btn-delete:hover{
+  color:crimson;
+}
+
+.post-text{
+  margin: 14px 0;
+  line-height: 1.4;
+  color: black;
+}
+
+.post-divider{
+  border: none;
+  border-top: 1px solid whitesmoke;
+  margin: 10px 0;
+}
+
+.post-actions{
+  display: flex;
+  justify-content: space-evenly;
+}
+
+.btn-action{
+  background: none;
+  border: none;
+  color: dimgray;
+  font-weight: bold;
+  cursor: pointer;
+  padding: 6px 12px;
+  border-radius: 4px;
+}
+
+.btn-action:hover{
+  background-color: whitesmoke;
+}

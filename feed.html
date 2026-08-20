@@ -1,7 +1,48 @@
 <head>
-    <title>Feed</title>
-    <link rel="stylesheet" href="style.css">
+  <title>Feed</title>
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-    
+  <div class="navbar">
+    <h1>FriendBook</h1>
+    <img
+      src="media/FriendBook Logo _ Bubbles.png"
+      alt="Logo"
+      title="logo"
+      style="height: 45px; width: auto; position: absolute; right: 20px"
+    />
+  </div>
+
+  <div class="feed-container">
+    <div class="card create-post-card">
+      <h3>Create a Post</h3>
+      <textarea
+        name="post-content"
+        id="post-content"
+        placeholder="What's on your mind?"
+        rows="3"
+      ></textarea>
+      <button type="button" class="btn-post">Post</button>
+    </div>
+
+    <div class="card post-card">
+      <div class="post-header">
+        <div>
+          <h4 class="post-author">Jane Doe</h4>
+          <span class="post-time">2 hours ago</span>
+        </div>
+        <button class="btn-delete" title="Delete Post">&times;</button>
+      </div>
+
+      <p class="post-text">
+        Lorem Ipsum Let's see how this post is going to look.
+      </p>
+      <hr class="post-divider" />
+
+      <div class="post-actions">
+        <button type="button" class="btn-action">Like</button>
+        <button type="button" class="btn-action">Comment</button>
+      </div>
+    </div>
+  </div>
 </body>

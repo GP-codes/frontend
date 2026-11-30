@@ -6,6 +6,8 @@
 <body>
   <div class="navbar">
     <h1>FriendBook</h1>
+    <button type="button" onclick="window.location.href='profile.html'">Profile</button>
+    <button type="button" id="logout-btn" class="btn-logout">Log Out</button>
     <img
       src="media/FriendBook Logo _ Bubbles.png"
       alt="Logo"
@@ -24,6 +26,10 @@
         rows="3"
       ></textarea>
       <button type="button" class="btn-post">Post</button>
+      <label for="post-user-id">Post as:</label>
+<select id="post-user-id">
+    <option value="">Loading users...</option>
+</select>
     </div>
 
     <div class="card post-card">

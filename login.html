@@ -1,4 +1,8 @@
+<!DOCTYPE html>
+<html lang="en">
 <head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Login Page</title>
   <link rel="stylesheet" href="style.css" />
 </head>
@@ -6,7 +10,7 @@
 <body>
   <div class="header"><h1>Login To Your Account</h1></div>
   <div>
-    <form method="post">
+    <form id="login-form" method="post">
       <fieldset>
         <legend>Enter Your Credentials</legend>
 
@@ -21,8 +25,11 @@
           required
         /><br /><br />
 
-        <input type="submit" id="submit" name="submit" /><br /><br />
+        <button type="submit" id="submit" name="submit">Login</button><br /><br />
       </fieldset>
     </form>
   </div>
+
+  <script src="script.js"></script>
 </body>
+</html>

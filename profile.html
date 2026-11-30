@@ -1,93 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
 <head>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Profile Page</title>
+  <link rel="stylesheet" href="style.css" />
 </head>
 
-<div class="navbar">
-  <h1>FriendBook</h1>
-  <img
-    src="media/FriendBook Logo _ Bubbles.png"
-    title="logo"
-    alt="logo"
-    style="height: 45px; width: auto; position: absolute; right: 20px"
-  />
-</div>
+<body>
+  <div class="navbar">
+    <h1>FriendBook</h1>
+    <img
+      src="media/FriendBook Logo _ Bubbles.png"
+      title="logo"
+      alt="logo"
+      style="height: 45px; width: auto; position: absolute; right: 20px"
+    />
+  </div>
 
-<div class="feed-container">
-  <div class="card profile-card">
-    <div class="profile-avatar">
-      <span>BR</span>
-    </div>
-
-    <div class="profile-info">
-      <h2 class="profile-name">Bob Ross</h2>
-      <p class="profile-handle">@bobross</p>
-      <p class="profile-bio">
-        Professional Painter 🎨. Turning my passions into artpeices.
-      </p>
-
-      <div class="profile-stats">
-        <div class="stat-item">
-          <span class="stat-number">248</span>
-          <span class="stat-label">Followers</span>
-        </div>
-        <div class="stat-item">
-          <span class="stat-number">782</span>
-          <span class="stat-label">Following</span>
-        </div>
-        <div class="stat-item">
-          <span class="stat-number">782</span>
-          <span class="stat-label">Following</span>
-        </div>
-        <div class="stat-item">
-          <span class="stat-number">69</span>
-          <span class="stat-label">Posts</span>
-        </div>
+  <div class="feed-container profile-container" id="profile-view">
+    <div class="card profile-card">
+      <div class="profile-avatar">
+        <span id="profile-initials">BR</span>
       </div>
 
-      <button type="button" class="btn-edit-profile">Edit Profile</button>
+      <div class="profile-info">
+        <h2 class="profile-name" id="profile-name">Bob Ross</h2>
+        <p class="profile-handle" id="profile-handle">@bobross</p>
+        <p class="profile-email" id="profile-email"></p>
+        <p class="profile-bio" id="profile-bio">
+          Professional Painter 🎨. Turning my passions into artpeices.
+        </p>
+
+        <div class="profile-stats">
+          <div class="stat-item">
+            <span class="stat-number" id="profile-follower-count">248</span>
+            <span class="stat-label">Followers</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number" id="profile-following-count">782</span>
+            <span class="stat-label">Following</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number" id="profile-posts-count">69</span>
+            <span class="stat-label">Posts</span>
+          </div>
+        </div>
+
+        <ul id="profile-followers-list"></ul>
+
+        <button type="button" class="btn-edit-profile" id="btn-edit-profile">Edit Profile</button>
+      </div>
+    </div>
+
+    <h3 class="section-title" id="profile-posts-heading">Bob's Posts</h3>
+
+    <div id="profile-posts-list">
+      <div class="card post-card dynamic-post">
+        <div class="post-header">
+          <div>
+            <h4 class="post-author">Bob Ross</h4>
+            <span class="post-time">3 hours ago</span>
+          </div>
+          <button type="button" class="btn-delete" title="Delete Post">&times;</button>
+        </div>
+
+        <p class="post-text">
+          Bob Ross is an amazing painter, and more importantly, the first user of
+          FriendBook! Excited to have Ross make some new friends!
+        </p>
+
+        <hr class="post-divider" />
+
+        <div class="post-actions">
+          <button type="button" class="btn-action">Like</button>
+          <button type="button" class="btn-action">Comment</button>
+        </div>
+
+        <div class="comments-section">
+          <div class="comment-input-area">
+            <input
+              type="text"
+              placeholder="Write a comment..."
+              class="comment-input"
+            />
+            <button type="button" class="btn-comment-submit">Reply</button>
+          </div>
+
+          <div class="comment-item">
+            <div class="comment-bubble">
+              <span class="comment-author">Alex Smith</span>
+              <p class="comment-text">Awesome! Keep it up!</p>
+            </div>
+            <span class="comment-time">1h ago</span>
+          </div>
+        </div>
+      </div>
     </div>
   </div>
 
-  <h3 class="section-title">Bob's Posts</h3>
-
-  <div class="card post-card">
-    <div class="post-header">
-      <div>
-        <h4 class="post-author">Bob Ross</h4>
-        <span class="post-time">3 hours ago</span>
-      </div>
-      <button class="btn-delete" title="Delete Post">&times;</button>
-    </div>
-
-    <p class="post-text">
-      Bob Ross is an amazing painter, and more importantly, the first user of
-      FriendBook! Excited to have Ross make some new friends!
-    </p>
-
-    <hr class="post-divider" />
-
-    <div class="post-actions">
-      <button type="button" class="btn-action">Like</button>
-      <button type="button" class="btn-action">Comment</button>
-    </div>
-
-    <div class="comments-section">
-      <div class="comment-input-area">
-        <input
-          type="text"
-          placeholder="Write a comment..."
-          class="comment-input"
-        />
-        <button type="button" class="btn-comment-submit">Reply</button>
-      </div>
-
-      <div class="comment-item">
-        <div class="comment-bubble">
-          <span class="comment-author">Alex Smith</span>
-          <p class="comment-text">Awesome! Keep it up!</p>
-        </div>
-        <span class="comment-time">1h ago</span>
-      </div>
-    </div>
-  </div>
-</div>
+  <script src="script.js"></script>
+</body>
+</html>

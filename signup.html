@@ -1,4 +1,8 @@
+<!DOCTYPE html>
+<html lang="en">
 <head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Signup Page</title>
   <link rel="stylesheet" href="style.css" />
 </head>
@@ -9,26 +13,29 @@
   </div>
 
   <div>
-    <form method="post">
+    <form id="signup-form" method="post">
       <fieldset>
         <legend>Create an Account</legend>
 
-        <label for="name">Full Name:</label>
-        <input type="text" id="name" name="name" required /><br /><br />
+        <label for="signup-name">Full Name:</label>
+        <input type="text" id="signup-name" name="name" required /><br /><br />
 
-        <label for="email">Email:</label>
-        <input type="email" id="email" name="email" required /><br /><br />
+        <label for="signup-email">Email:</label>
+        <input type="email" id="signup-email" name="email" required /><br /><br />
 
-        <label for="password">Password:</label>
+        <label for="signup-password">Password:</label>
         <input
           type="password"
-          id="password"
+          id="signup-password"
           name="password"
           required
         /><br /><br />
 
-        <input type="submit" id="submit" name="submit" /><br /><br />
+        <button type="submit" id="submit" name="submit">Sign Up</button><br /><br />
       </fieldset>
     </form>
   </div>
+
+  <script src="script.js"></script>
 </body>
+</html>

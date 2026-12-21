@@ -1,4 +1,4 @@
-const BASE_URL = const BASE_URL = "https://backend-mrkh.onrender.com";
+const BASE_URL = "https://backend-mrkh.onrender.com";
 const POSTS_URL = `${BASE_URL}/posts`;
 const USERS_URL = `${BASE_URL}/users`;
 const COMMENTS_URL = `${BASE_URL}/comments`;
